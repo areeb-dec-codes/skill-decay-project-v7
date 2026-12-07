@@ -1,0 +1,68 @@
+.127.0.0.1 - - [30/Nov/2026 20:54:20] "GET /api/state HTTP/1.1" 401 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/login HTTP/1.1" 401 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/register HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/delete HTTP/1.1" 404 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/save HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/save HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/practice HTTP/1.1" 200 -
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f37ef970>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360da80>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360dc60>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360de40>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360df30>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360d3f0>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360e200>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360e2f0>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360e4d0>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360e6b0>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360e980>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360ea70>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f63f360ed40>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/questions HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/quiz HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/quiz HTTP/1.1" 400 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/quiz HTTP/1.1" 400 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/profile HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/delete HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 20:54:20] "GET /api/state HTTP/1.1" 401 -
+.
+----------------------------------------------------------------------
+Ran 2 tests in 1.060s
+
+OK
